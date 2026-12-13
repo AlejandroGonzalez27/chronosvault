@@ -4,7 +4,6 @@ Portal web especializado en **videojuegos sencillos, juegos de memoria y compara
 
 ## Integrantes del Grupo (Grupo 03 - 1º DAM)
 * **Alejandro González Cáceres**
-* **Sebastián Dante**
 
 ## Estructura de Carpetas y Autoría (Responsables)
 ```text
