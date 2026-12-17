@@ -16,17 +16,17 @@ chronosvault/
 ├── juegos/
 │   └── index.html               # Responsable: Alejandro González
 ├── comparativas/
-│   └── index.html               # Responsable: Sebastián Dante
+│   └── index.html               # Responsable: Alejandro González
 ├── guias/
-│   └── index.html               # Responsable: Sebastián Dante
+│   └── index.html               # Responsable: Alejandro González
 ├── foro/
 │   └── index.html               # Responsable: Alejandro González
 ├── aviso-legal/
 │   └── index.html               # Responsable: Alejandro González
 ├── politica-privacidad/
-│   └── index.html               # Responsable: Sebastián Dante
+│   └── index.html               # Responsable: Alejandro González
 ├── politica-cookies/
-│   └── index.html               # Responsable: Sebastián Dante
+│   └── index.html               # Responsable: Alejandro González
 ├── index.html                   # Home (/) — Responsable: Alejandro González
 ├── package.json
 ├── vite.config.js
